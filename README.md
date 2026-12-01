@@ -1,10 +1,10 @@
 # AWS First Cloud Journey 2025 - Internship Report
 
-[![Deploy Hugo site to GitHub Pages](https://github.com/Mfree-Ioah67/learning--aws--fcj2025/actions/workflows/hugo.yml/badge.svg)](https://github.com/Mfree-Ioah67/learning--aws--fcj2025/actions/workflows/hugo.yml)
+[![Deploy Hugo site to GitHub Pages](https://github.com/nguyenphh0511/learning--aws--fcj2025/actions/workflows/hugo.yml/badge.svg)](https://github.com/nguyenphh0511/learning--aws--fcj2025/actions/workflows/hugo.yml)
 
 Documentation of my AWS First Cloud Journey 2025 internship experience. Built with Hugo and deployed on GitHub Pages.
 
-🌐 **Live Site**: [https://mfree-ioah67.github.io/learning--aws--fcj2025/](https://mfree-ioah67.github.io/learning--aws--fcj2025/)
+🌐 **Live Site**: [https://nguyenphh0511.github.io/learning--aws--fcj2025/](https://nguyenphh0511.github.io/learning--aws--fcj2025/)
 
 ## 📋 Content Overview
 
@@ -42,7 +42,7 @@ Program feedback with suggestions for improvement and recommendations
 
 ```bash
 # Clone repository
-git clone https://github.com/Mfree-Ioah67/learning--aws--fcj2025.git
+git clone https://github.com/nguyenphh0511/learning--aws--fcj2025.git
 cd learning--aws--fcj2025/fcj-workshop-template-main
 
 # Run local server
